@@ -1,0 +1,24 @@
+{
+  "title": "Start Smart Mzansi",
+  "author": "GoTo Communications",
+  "owner_name": "GoTo Communications",
+  "owner_email": "hello@gotocommunications.co.za",
+  "description": "A weekly South African podcast on how to start and run a business or an organisation, one small step at a time, with a practical AI tool shown in every episode. From side hustle to registered company, non-profit or community organisation, in plain South African terms. Researched and written with AI for GoTo Communications, and voiced by AI. General information, not legal or financial advice.",
+  "credit": "This episode is researched and written with AI for GoTo Communications, and voiced by AI. It is general information, not legal or financial advice. Thandi, Sipho and Mme Dineo are fictional characters.",
+  "language": "en-za",
+  "category": "Business",
+  "subcategory": "Entrepreneurship",
+  "explicit": false,
+  "show_type": "serial",
+  "site_url": "https://gotocomm.github.io/start-smart-mzansi/",
+  "contact_url": "https://gotocommunications.co.za",
+  "auto_publish": false,
+  "voices": {
+    "HOST":      {"voice": "en-ZA-LukeNeural", "rate": "-2%", "pitch": "+0Hz"},
+    "THANDI":    {"voice": "en-ZA-LeahNeural", "rate": "+4%", "pitch": "+2Hz"},
+    "MME DINEO": {"voice": "en-ZA-LeahNeural", "rate": "-8%", "pitch": "-6Hz"},
+    "SIPHO":     {"voice": "en-ZA-LukeNeural", "rate": "+8%", "pitch": "+8Hz"},
+    "VOICE":     {"voice": "en-ZA-LeahNeural", "rate": "+0%", "pitch": "+0Hz"}
+  },
+  "fallback_voice_tld": "co.za"
+}
