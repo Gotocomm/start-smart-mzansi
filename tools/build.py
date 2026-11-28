@@ -113,7 +113,7 @@ async def edge(text, out, v):
 def edge_part(text, out, v):
     for attempt in range(3):
         try:
-            asyncio.run(edge(text, out, v))
+            asyncio.run(asyncio.wait_for(edge(text, out, v), timeout=120))
             if out.stat().st_size > 2000:
                 return True
         except Exception as e:  # network or service change
