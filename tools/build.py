@@ -160,7 +160,7 @@ def notes_html(ep):
     if ep["move"]:
         n += f"<p><strong>Your move:</strong> {escape(clean(ep['move']))}</p>"
     if ep["prompt"]:
-        n += f"<p><strong>AI prompt of the week</strong> (copy it into any free chat assistant):</p><pre>{escape(ep['prompt'].strip('`').strip())}</pre>"
+        n += f"<p><strong>Today's AI prompt</strong> (copy it into any free chat assistant):</p><pre>{escape(ep['prompt'].strip('`').strip())}</pre>"
     n += f"<p>{escape(CFG['credit'])}</p>"
     if ep["sources"]:
         n += "<p>Sources:</p><ul>" + "".join(f'<li><a href="{escape(u)}">{escape(t)}</a></li>' for t, u in ep["sources"]) + "</ul>"
@@ -220,7 +220,7 @@ def build_page(eps):
       <p>{e_(e['meta']['description'])}</p>
       <audio controls preload="none" src="audio/{e['slug']}.mp3"></audio>
       {f'<p><strong>Your move:</strong> {e_(clean(e["move"]))}</p>' if e['move'] else ''}
-      {f'<details><summary>AI prompt of the week</summary><pre>{e_(e["prompt"].strip("`").strip())}</pre></details>' if e['prompt'] else ''}
+      {f'<details><summary>Today&#39;s AI prompt</summary><pre>{e_(e["prompt"].strip("`").strip())}</pre></details>' if e['prompt'] else ''}
       {'<details><summary>Sources</summary><ul>' + ''.join(f'<li><a href="{e_(u)}">{e_(t)}</a></li>' for t, u in e['sources']) + '</ul></details>' if e['sources'] else ''}
     </article>""" for e in eps)
     page = f"""<!DOCTYPE html>

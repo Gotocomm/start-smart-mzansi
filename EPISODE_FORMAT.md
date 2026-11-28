@@ -7,7 +7,7 @@ One file per episode in `episodes/`, named `sNNeMM.md` (for example `s01e03.md` 
 title: S1 E3: Being a sole proprietor
 season: 1
 episode: 3
-date: 2026-12-08
+date: 2026-12-01
 status: publish
 description: Two or three sentences describing the episode for podcast apps.
 ---
@@ -54,7 +54,7 @@ Most episodes are full episodes and need no `type` line. For a short extra, add 
 
 ```markdown
 ---
-title: Trailer: Start Smart Mzansi starts 8 December
+title: Trailer: Start Smart Mzansi starts 29 November
 season: 1
 episode: 0
 type: trailer

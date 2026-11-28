@@ -2,7 +2,7 @@
 
 The AI writer reads this file before every episode. Each row fixes the topic, character and learning goal so ten automated episodes hold together as one season. Release dates go in each episode file's `date:` line.
 
-Launch: Episodes 1 to 3 are released on launch day, then one episode a week.
+Launch: Episode 1 is released on Sunday 29 November 2026, then one episode every day (Episode 2 on 30 November, Episode 3 on 1 December, Episode 4 on 2 December, and so on).
 
 ## Season 1: Welcome to the World of Business
 
@@ -21,7 +21,7 @@ Ten episodes on the foundations: what a business or organisation is, which legal
 | 9 | Registering step by step | Sipho and Mme Dineo | Name reservation, registration, documents and current fees | Building a personal registration checklist | Fees and processes, verified that week |
 | 10 | After registration | All three | Annual returns, beneficial ownership filing, SARS, a business bank account and NPO reporting | Building a yearly compliance calendar | Upcoming filing deadlines |
 
-Season 1 rule: every fee, form, threshold and legal requirement is checked that week against CIPC, SARS, the Department of Social Development, the Master of the High Court, the Companies Act or the Nonprofit Organisations Act. Episodes go out only after a person changes `status: draft` to `status: approved`.
+Season 1 rule: every fee, form, threshold and legal requirement is checked that week against CIPC, SARS, the Department of Social Development, the Master of the High Court, the Companies Act or the Nonprofit Organisations Act. Episodes go out automatically on their release date (`auto_publish` is on); set `status: draft` to hold one.
 
 ## Season 2: Getting Started
 

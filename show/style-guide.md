@@ -13,12 +13,12 @@ Use these exact labels on their own lines, plus `[OPEN]` before and `[CLOSE]` af
 
 | Label | Length | Job |
 | --- | --- | --- |
-| `**[STORY]**` | about 1 min | A short scene with a character facing the week's problem. Ends on the question the episode answers. |
-| `**[PULSE]**` | about 2 min | What moved in the South African economy this week that matters to small operators. Fresh, dated, sourced. End with "why this matters to you". |
+| `**[STORY]**` | about 1 min | A short scene with a character facing the episode's problem. Ends on the question the episode answers. |
+| `**[PULSE]**` | about 2 min | What moved in the South African economy in the last few days that matters to small operators. Fresh, dated, sourced. End with "why this matters to you". |
 | `**[LESSON]**` | 6 to 7 min | The core topic, explained plainly with local examples. Return to the character at least once. |
 | `**[AI ASSIST]**` | 2 to 3 min | One real task done with a free or low-cost AI tool. Read the prompt aloud in the character's situation. Explain why the prompt works. Remind listeners AI can be wrong about laws, fees and prices. |
 | `**[DON'T GET CAUGHT]**` | about 1 min | One common mistake, penalty or scam to avoid. |
-| `**[YOUR MOVE]**` | about 1 min | One action to take before next week. Small and specific. |
+| `**[YOUR MOVE]**` | about 1 min | One action to take before the next episode. Small and specific. |
 
 Target length: 1,900 to 2,200 spoken words (13 to 15 minutes). The build rejects anything under 900 or over 2,700.
 
