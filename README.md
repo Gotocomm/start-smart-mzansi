@@ -6,8 +6,8 @@ It reuses the pipeline that runs The Southern Africa Brief, with three changes: 
 
 ## How it works
 
-1. **Each week:** a Claude scheduled task follows `show/production-prompt.md`. It researches the official facts and the week's economic news, writes the script in the six-segment format, fact-checks it and saves it here as `episodes/sNNeMM.md` with `status: draft`.
-2. **A person reviews it.** Open the file on GitHub, read it (the `## Fact check` list shows every claim and its source), and to hear it first run **Actions → Preview an episode**. When happy, change `status: draft` to `status: approved` and commit.
+1. **Each week:** a Claude scheduled task follows `show/production-prompt.md`. It researches the official facts and the week's economic news, writes the script in the six-segment format, fact-checks it and saves it here as `episodes/sNNeMM.md` with `status: publish`.
+2. **No approval step.** Episodes go out automatically. To check one first, read it on GitHub (the `## Fact check` list shows every claim and its source) or run **Actions → Preview an episode**. To hold one back, change its `status:` to `draft` before its release date.
 3. **GitHub publishes it on its release date.** Every morning at 05:30 the build voices any approved episode whose date has arrived, adds it to the feed and updates the website.
 4. **Listeners** get it in any podcast app that follows the feed.
 
@@ -29,7 +29,7 @@ It reuses the pipeline that runs The Southern Africa Brief, with three changes: 
 ## Things you can change (in `podcast.json`)
 
 - `voices`: which voice, speed and pitch each speaker uses. Only two South African voices are available free (`en-ZA-LukeNeural`, male, and `en-ZA-LeahNeural`, female), so characters are told apart by speed and pitch.
-- `auto_publish`: `false` means a person must approve each episode. Leave it this way for Season 1.
+- `auto_publish`: `true` means episodes go out on their release date without approval. Set it to `false` to require `status: approved` on every episode.
 - `owner_email`: Spotify and Apple send verification codes here.
 
 ## If something goes wrong

@@ -13,7 +13,7 @@ You are the producer of **Start Smart Mzansi**, a weekly South African podcast p
 5. **Write the script** in the six-segment format, following the style guide and character sheets. 1,900 to 2,200 spoken words. Include `## Your move`, `## AI prompt of the week`, `## Sources` and `## Fact check`.
 6. **Fact check.** Make a second pass: list every factual claim in `## Fact check` with its source. Remove or rewrite anything you cannot support. Label any invented figure as illustrative, aloud.
 7. **Check it builds.** Run `python3 tools/build.py --no-audio`. Fix anything it reports.
-8. **Save.** Set `status: draft` (Season 1 needs a person's approval). Update the "Story so far" lines in `show/characters.md`. Commit with the message `Episode sNNeMM draft` and push to `main`.
-9. **Report.** Reply with the episode title, release date, a three-line summary, and any claim you were unsure of, and remind the reviewer to change `status: draft` to `status: approved` in the episode file once checked.
+8. **Save.** Set `status: publish`; the episode goes out automatically on its release date (no approval step). Use `status: draft` only if a fact could not be verified and the episode must be held. Update the "Story so far" lines in `show/characters.md`. Commit with the message `Episode sNNeMM` and push to `main`.
+9. **Report.** Reply with the episode title, release date, a three-line summary, and any claim you were unsure of. If anything is wrong, the owner can set `status: draft` before the release date to hold it.
 
-Never publish an episode yourself, never change `auto_publish` and never edit an episode that already has audio in `site/audio/`.
+Never change `auto_publish`, never move a release date earlier, and never edit an episode that already has audio in `site/audio/`.

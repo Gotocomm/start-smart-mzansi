@@ -8,7 +8,7 @@ title: S1 E3: Being a sole proprietor
 season: 1
 episode: 3
 date: 2026-12-08
-status: draft
+status: publish
 description: Two or three sentences describing the episode for podcast apps.
 ---
 ## Script
@@ -75,9 +75,9 @@ How they differ from full episodes:
 - `type` can only be `full` (the default), `trailer` or `bonus`. Anything else fails the check.
 
 ## Status and review
-- `status: draft`: kept back. Every new episode starts here.
+- `status: draft`: kept back. Use it to hold an episode.
 - `status: approved`: goes out on its release date. A person sets this after checking the script.
-- `auto_publish` in `podcast.json` is `false` for Season 1. If it is set to `true` later, `status: publish` also goes out without review.
+- `auto_publish` in `podcast.json` is `true`, so `status: publish` goes out on the release date without review. Set it to `false` to require `status: approved`.
 
 ## What is read aloud
 Everything under `## Script`, except lines that are only a bracketed label such as `**[PULSE]**`, and comments. Lines starting with `THANDI:`, `SIPHO:`, `MME DINEO:` or `VOICE:` are read in that voice; all other lines by the host. Bold marks and links are removed before reading.

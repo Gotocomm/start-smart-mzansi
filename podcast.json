@@ -12,7 +12,7 @@
   "show_type": "serial",
   "site_url": "https://gotocomm.github.io/start-smart-mzansi/",
   "contact_url": "https://gotocommunications.co.za",
-  "auto_publish": false,
+  "auto_publish": true,
   "voices": {
     "HOST":      {"voice": "en-ZA-LukeNeural", "rate": "-2%", "pitch": "+0Hz"},
     "THANDI":    {"voice": "en-ZA-LeahNeural", "rate": "+4%", "pitch": "+2Hz"},
