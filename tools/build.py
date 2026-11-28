@@ -50,16 +50,21 @@ def parse(path):
     for k in ("title", "description"):
         if not meta.get(k):
             raise ValueError(f"missing '{k}' in the header")
-    labels = [l.upper() for l in re.findall(r"^\**\[([^\]]+)\]\**\s*$", sections["script"], re.M)]
-    missing = [s for s in SEGMENTS if s not in labels]
-    if missing:
-        raise ValueError("script is missing segment(s): " + ", ".join(missing))
+    kind = meta.get("type", "full").lower()
+    if kind not in ("full", "trailer", "bonus"):
+        raise ValueError("type must be full, trailer or bonus")
+    if kind == "full":
+        labels = [l.upper() for l in re.findall(r"^\**\[([^\]]+)\]\**\s*$", sections["script"], re.M)]
+        missing = [s for s in SEGMENTS if s not in labels]
+        if missing:
+            raise ValueError("script is missing segment(s): " + ", ".join(missing))
     parts = spoken_parts(sections["script"])
     words = sum(len(t.split()) for _, t in parts)
-    if not MIN_WORDS <= words <= MAX_WORDS:
-        raise ValueError(f"script is {words} words; expected {MIN_WORDS} to {MAX_WORDS}")
+    lo, hi = (MIN_WORDS, MAX_WORDS) if kind == "full" else (60, 900)
+    if not lo <= words <= hi:
+        raise ValueError(f"script is {words} words; expected {lo} to {hi}")
     link = r"\[([^\]]+)\]\((https?://[^)\s]+)\)"
-    return {"slug": path.stem, "meta": meta, "parts": parts, "words": words,
+    return {"slug": path.stem, "meta": meta, "parts": parts, "words": words, "kind": kind,
             "season": int(sm.group(1)), "episode": int(sm.group(2)),
             "sources": re.findall(link, sections.get("sources", "")),
             "prompt": sections.get("ai prompt of the week", "").strip(),
@@ -178,8 +183,8 @@ def build_feed(eps):
       <enclosure url="{escape(base)}audio/{ep['slug']}.mp3" length="{mp3.stat().st_size}" type="audio/mpeg"/>
       <itunes:duration>{hms(ep['seconds'])}</itunes:duration>
       <itunes:season>{ep['season']}</itunes:season>
-      <itunes:episode>{ep['episode']}</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
+      {f"<itunes:episode>{ep['episode']}</itunes:episode>" if ep['kind'] == 'full' else ''}
+      <itunes:episodeType>{ep['kind']}</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>""")
     feed = f"""<?xml version="1.0" encoding="UTF-8"?>
@@ -210,7 +215,7 @@ def build_page(eps):
     e_ = html.escape
     rows = "".join(f"""
     <article>
-      <p class="tag">Season {e['season']} · Episode {e['episode']}</p>
+      <p class="tag">{f"Season {e['season']} · Episode {e['episode']}" if e['kind'] == 'full' else e['kind'].capitalize()}</p>
       <h2>{e_(e['meta']['title'])}</h2>
       <p>{e_(e['meta']['description'])}</p>
       <audio controls preload="none" src="audio/{e['slug']}.mp3"></audio>
