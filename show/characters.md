@@ -11,6 +11,8 @@ The three characters are fictional, and the show says so. They carry the stories
 - **Her arc:** from "I just cook" to running a priced, recorded, sustainable catering business.
 - **Story so far:**
   - S1E1: cooks 12 plates on a typical Saturday; a church lunch has asked for 40. Did not know what one plate costs her to make. (Example prices in S1E1 were illustrative: R80 a plate, R2,400 costs for 40 plates.)
+  - S1E2: the church asked her to cook for the old age home every Friday at cost; she is weighing charity against business.
+  - S1E3: did a funeral order for 60 people; a cousin who works at a bank asked about tax. Has started an income and expense log; found transport (taxis to fetch ingredients) costs more than gas each month. Next step: ask Mangaung environmental health about a Certificate of Acceptability.
 
 ## Sipho (voice: SIPHO)
 - **Place:** Soshanguve, Tshwane, Gauteng.
@@ -28,7 +30,9 @@ The three characters are fictional, and the show says so. They carry the stories
 - **Personality:** patient, respected, mission-first, tired of funders' forms but determined. Speaks with authority.
 - **Way of speaking:** calm and measured; isiXhosa greetings ("Molweni"); "Mme" is a term of respect.
 - **Her arc:** from a trusted informal creche to a registered, well-governed, fundable organisation.
-- **Story so far:** mentioned in S1E1 ("funders ask harder questions about money than most customers"); first major role S1E2.
+- **Story so far:**
+  - S1E1: mentioned ("funders ask harder questions about money than most customers").
+  - S1E2: 23 children, three helpers, short every month; some parents pay in full, some half, two nothing. Her nephew says run it like a business; her pastor says find donors. Could not show a funder her monthly costs; that is her homework. Leaning towards a non-profit.
 
 ## Voices
 Set in `podcast.json` under `voices`. The host uses the male South African voice so the show sounds different from The Southern Africa Brief.
