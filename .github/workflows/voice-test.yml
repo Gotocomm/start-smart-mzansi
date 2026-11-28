@@ -1,0 +1,37 @@
+name: Preview an episode
+
+# Run by hand from the Actions tab. Voices one episode (draft or not) and attaches the MP3
+# to the run as a download, so it can be reviewed before approval. Nothing is published.
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode file name without .md, for example s01e01"
+        required: true
+        default: "s01e01"
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/requirements.txt
+      - name: Voice the episode
+        env:
+          EP: ${{ inputs.episode }}
+        run: |
+          python3 - <<'EOF'
+          import os, sys; sys.path.insert(0, "tools")
+          from pathlib import Path
+          import build
+          ep = build.parse(Path("episodes") / f"{os.environ['EP']}.md")
+          print(ep["words"], "words,", len(ep["parts"]), "voice parts")
+          print("voices used:", build.synthesise(ep["parts"], Path("preview.mp3")))
+          EOF
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preview-${{ inputs.episode }}
+          path: preview.mp3
