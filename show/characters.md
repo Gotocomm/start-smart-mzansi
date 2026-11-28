@@ -1,0 +1,34 @@
+# Character sheets
+
+The three characters are fictional, and the show says so. They carry the stories across seasons so listeners follow real-feeling journeys. Keep them consistent: before writing, check what earlier episodes said about them, and add new facts to the "Story so far" lines below when an episode establishes them.
+
+## Thandi (voice: THANDI)
+- **Place:** Mangaung (Bloemfontein), Free State.
+- **What she does:** home catering for church events, funerals and family functions; orders come in on WhatsApp.
+- **Form:** sole proprietor, weighing up whether to register a company.
+- **Personality:** practical, hard-working, proud of her food, a little sceptical of paperwork and "experts". Learns by doing. Funny under pressure.
+- **Way of speaking:** direct and warm; occasional Sesotho ("Ao!", "ke a leboha"). Never a caricature.
+- **Her arc:** from "I just cook" to running a priced, recorded, sustainable catering business.
+- **Story so far:**
+  - S1E1: cooks 12 plates on a typical Saturday; a church lunch has asked for 40. Did not know what one plate costs her to make. (Example prices in S1E1 were illustrative: R80 a plate, R2,400 costs for 40 plates.)
+
+## Sipho (voice: SIPHO)
+- **Place:** Soshanguve, Tshwane, Gauteng.
+- **What he does:** building a delivery app for township businesses; wants investors.
+- **Form:** needs a private company (Pty) Ltd.
+- **Personality:** ambitious, quick, tech-confident, sometimes skips steps; learns that investors care about basics.
+- **Way of speaking:** energetic, some township slang and isiZulu or Setswana; uses startup words, which the host gently unpacks.
+- **His arc:** from pitch-deck dreams to a properly registered, compliant company with real customers.
+- **Story so far:** not yet introduced (first major role S1E4).
+
+## Mme Dineo (voice: MME DINEO)
+- **Place:** Khayelitsha, Cape Town, Western Cape.
+- **What she does:** runs a community creche (early childhood development centre).
+- **Form:** setting up a non-profit company (NPC) to attract funders.
+- **Personality:** patient, respected, mission-first, tired of funders' forms but determined. Speaks with authority.
+- **Way of speaking:** calm and measured; isiXhosa greetings ("Molweni"); "Mme" is a term of respect.
+- **Her arc:** from a trusted informal creche to a registered, well-governed, fundable organisation.
+- **Story so far:** mentioned in S1E1 ("funders ask harder questions about money than most customers"); first major role S1E2.
+
+## Voices
+Set in `podcast.json` under `voices`. The host uses the male South African voice so the show sounds different from The Southern Africa Brief.

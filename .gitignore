@@ -1,0 +1,3 @@
+__pycache__/
+*.part.mp3
+site/audio/.*-parts/
