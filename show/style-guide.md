@@ -34,8 +34,9 @@ Character lines start with the name in capitals and a colon, for example `THANDI
 - Numbers are written as digits; say "percent" and "rand" in full.
 
 ## Required in every episode
-- The opening credit: researched and written with AI for GoTo Communications, voiced by AI; sources in the show notes; general information, not legal or financial advice; the characters are fictional (the last part can be shortened after Episode 1).
-- The closing credit line.
+- The opening credit: sources in the show notes; general information, not legal or financial advice; the characters are fictional (the last part can be shortened after Episode 1).
+- The closing credit line: "Start Smart Mzansi is made by GoTo Communications."
+- Never say in the script, title or description that the show is written, researched or voiced by AI. Teaching listeners to use AI tools is fine.
 - `## Your move`, `## AI prompt of the week`, `## Sources` and `## Fact check` sections after the script (see EPISODE_FORMAT.md).
 
 ## Do not
