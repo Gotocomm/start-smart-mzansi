@@ -34,6 +34,7 @@ The three characters are fictional, and the show says so. They carry the stories
 - **Story so far:**
   - S1E1: mentioned ("funders ask harder questions about money than most customers").
   - S1E2: 23 children, three helpers, short every month; some parents pay in full, some half, two nothing. Her nephew says run it like a business; her pastor says find donors. Could not show a funder her monthly costs; that is her homework. Leaning towards a non-profit.
+  - S1E5: has written down a full month of costs for the first time (illustrative: R18,000 costs, R11,000 fees, R7,000 gap). A small foundation visitor said it only funds registered organisations. Decides a non-profit company (NPC) fits; told her nephew any surplus belongs to the children. Considering two fellow directors: a retired primary school teacher on her street and a mother who keeps the books for a local shop. Illustrative name used: "Kwa-Dineo Educare NPC". Next: NPO registration and the other routes (S1E6).
 
 ## Voices
 Set in `podcast.json` under `voices`. The host uses the male South African voice so the show sounds different from The Southern Africa Brief.
