@@ -21,7 +21,8 @@ The three characters are fictional, and the show says so. They carry the stories
 - **Personality:** ambitious, quick, tech-confident, sometimes skips steps; learns that investors care about basics.
 - **Way of speaking:** energetic, some township slang and isiZulu or Setswana; uses startup words, which the host gently unpacks.
 - **His arc:** from pitch-deck dreams to a properly registered, compliant company with real customers.
-- **Story so far:** not yet introduced (first major role S1E4).
+- **Story so far:**
+  - S1E4: introduced in an internet cafe in Soshanguve with a pitch deck for a township delivery app (spaza shops, chesa nyama, vetkoek sellers). An investor ended a ten-minute meeting because Sipho had no company, directors or share structure. Learns what a Pty Ltd is; plans to be sole incorporator, director and shareholder at first, with an investor later (share example in S1E4 was illustrative: 100 shares, investor 20 new shares, 16 percent). Next step: map incorporators, directors and shareholders and read the standard MOI (CoR 15.1A).
 
 ## Mme Dineo (voice: MME DINEO)
 - **Place:** Khayelitsha, Cape Town, Western Cape.
