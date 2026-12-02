@@ -13,6 +13,7 @@ The three characters are fictional, and the show says so. They carry the stories
   - S1E1: cooks 12 plates on a typical Saturday; a church lunch has asked for 40. Did not know what one plate costs her to make. (Example prices in S1E1 were illustrative: R80 a plate, R2,400 costs for 40 plates.)
   - S1E2: the church asked her to cook for the old age home every Friday at cost; she is weighing charity against business.
   - S1E3: did a funeral order for 60 people; a cousin who works at a bank asked about tax. Has started an income and expense log; found transport (taxis to fetch ingredients) costs more than gas each month. Next step: ask Mangaung environmental health about a Certificate of Acceptability.
+  - S1E7: met Sipho and Mme Dineo in an online workshop breakout room. Her cousin says register a company, her pastor says start an NPO for the old age home meals, and a man at the taxi rank offered "a company and a trust for one price" (she did not take it). Using the four questions (goal, money, risk, funding) she stays a sole proprietor for now ("I am not behind. I am just not there yet"). Triggers to revisit: a partner, a corporate client wanting a registered company, a lease, staff or equipment on credit. The Friday old age home meals may belong in a separate project, perhaps the church's, not inside her business.
 
 ## Sipho (voice: SIPHO)
 - **Place:** Soshanguve, Tshwane, Gauteng.
@@ -23,6 +24,7 @@ The three characters are fictional, and the show says so. They carry the stories
 - **His arc:** from pitch-deck dreams to a properly registered, compliant company with real customers.
 - **Story so far:**
   - S1E4: introduced in an internet cafe in Soshanguve with a pitch deck for a township delivery app (spaza shops, chesa nyama, vetkoek sellers). An investor ended a ten-minute meeting because Sipho had no company, directors or share structure. Learns what a Pty Ltd is; plans to be sole incorporator, director and shareholder at first, with an investor later (share example in S1E4 was illustrative: 100 shares, investor 20 new shares, 16 percent). Next step: map incorporators, directors and shareholders and read the standard MOI (CoR 15.1A).
+  - S1E7: in the online workshop breakout room with Thandi and Mme Dineo, confirms a private company (profit goal, future investor, risk from riders and contracts, funding that wants shares). Next: CIPC and BizPortal (S1E8).
 
 ## Mme Dineo (voice: MME DINEO)
 - **Place:** Khayelitsha, Cape Town, Western Cape.
@@ -36,6 +38,7 @@ The three characters are fictional, and the show says so. They carry the stories
   - S1E2: 23 children, three helpers, short every month; some parents pay in full, some half, two nothing. Her nephew says run it like a business; her pastor says find donors. Could not show a funder her monthly costs; that is her homework. Leaning towards a non-profit.
   - S1E5: has written down a full month of costs for the first time (illustrative: R18,000 costs, R11,000 fees, R7,000 gap). A small foundation visitor said it only funds registered organisations. Decides a non-profit company (NPC) fits; told her nephew any surplus belongs to the children. Considering two fellow directors: a retired primary school teacher on her street and a mother who keeps the books for a local shop. Illustrative name used: "Kwa-Dineo Educare NPC". Next: NPO registration and the other routes (S1E6).
   - S1E6: invited the retired teacher and the bookkeeper (her prospective fellow directors) for tea on a Saturday; the teacher suggested a trust (her brother's family has one), the bookkeeper pointed to the church soup kitchen, a voluntary association with a constitution. Mme Dineo keeps the NPC choice ("the creche belongs to the community"); plan is CIPC first, then NPO registration with Social Development, with SARS tax exemption as a separate step ("two doors, not one"). The bookkeeper drafted a constitution outline prompt for the church soup kitchen.
+  - S1E7: in the online workshop breakout room with Thandi and Sipho, confirms the NPC with NPO registration on top (every rand back to the children, creche belongs to the community, lease and children in her care, grants and donors).
 
 ## Voices
 Set in `podcast.json` under `voices`. The host uses the male South African voice so the show sounds different from The Southern Africa Brief.
