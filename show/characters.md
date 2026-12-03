@@ -25,6 +25,7 @@ The three characters are fictional, and the show says so. They carry the stories
 - **Story so far:**
   - S1E4: introduced in an internet cafe in Soshanguve with a pitch deck for a township delivery app (spaza shops, chesa nyama, vetkoek sellers). An investor ended a ten-minute meeting because Sipho had no company, directors or share structure. Learns what a Pty Ltd is; plans to be sole incorporator, director and shareholder at first, with an investor later (share example in S1E4 was illustrative: 100 shares, investor 20 new shares, 16 percent). Next step: map incorporators, directors and shareholders and read the standard MOI (CoR 15.1A).
   - S1E7: in the online workshop breakout room with Thandi and Mme Dineo, confirms a private company (profit goal, future investor, risk from riders and contracts, funding that wants shares). Next: CIPC and BizPortal (S1E8).
+  - S1E8: back at his corner table in the Soshanguve internet cafe, his one page (incorporator, director, sole shareholder) taped to the wall. The cafe owner (fictional, unnamed) offered to register the company on his own CIPC profile with money loaded on it; Sipho declines and registers his own CIPC customer code with his own ID, cellphone and email ("the phone in my hand gets the PIN"). Has looked at BizPortal's services (company registration, SARS tax, UIF, bank account, .co.za domain). Next: registering step by step with Mme Dineo (S1E9).
 
 ## Mme Dineo (voice: MME DINEO)
 - **Place:** Khayelitsha, Cape Town, Western Cape.
